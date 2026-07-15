@@ -7,7 +7,8 @@ It's Just the bare minimum pretty much, because I don't really need it to be com
 # PCB
 
 <img width="1224" height="807" alt="Screenshot 2026-07-04 114736" src="https://github.com/user-attachments/assets/8d99afb7-03ed-48ab-9259-e9d2eb6e1177" />
-<img width="1320" height="729" alt="Screenshot 2026-07-04 112907" src="https://github.com/user-attachments/assets/9ee3f059-32c7-43b0-bbcc-7c1e5b6ba16c" />
+<img width="755" height="497" alt="Screenshot 2026-07-15 104944" src="https://github.com/user-attachments/assets/e5977afb-f192-4034-a716-748185afe111" />
+
 
 # Case
 
