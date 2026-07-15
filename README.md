@@ -15,8 +15,8 @@ It's Just the bare minimum pretty much, because I don't really need it to be com
 
 # BOM
 
-6x MX-Style switches
-6x Blank DSA Ke
-1x Seeed Studio XIAO RP2040
-1x 3d-Printed Case in 2 parts
-4x M3x16mm screws + nuts
+-6x MX-Style switches
+-6x Blank DSA Ke
+-1x Seeed Studio XIAO RP2040
+-1x 3d-Printed Case in 2 parts
+-4x M3x16mm screws + nuts
